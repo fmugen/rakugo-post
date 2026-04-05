@@ -1,0 +1,26 @@
+article:
+  model: "claude-haiku-4-5-20251001"
+  max_tokens: 3000
+
+style:
+  cross_references:
+    - "日本神話（記紀）"
+    - "西洋哲学（ソクラテス、カント、キェルケゴール等）"
+    - "現代起業家・思想家"
+    - "仏教・禅の思想"
+
+note:
+  post_time: "09:00"
+  headless: false
+  auto_publish: false
+  tags:
+    - "落語"
+    - "人生論"
+    - "じゅげむ"
+    - "Note"
+    - "自己啓発を疑う"
+
+header:
+  width: 1280
+  height: 670
+  font: "Noto Serif CJK JP"

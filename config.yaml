@@ -1,0 +1,40 @@
+# 記事生成設定
+article:
+  model: "claude-haiku-4-5-20251001"
+  max_tokens: 3000
+  target_length: "2000〜2500字"
+
+# じゅげむスタイル設定
+style:
+  author_name: "じゅげむ"
+  tone: "江戸落語の語り口"
+  cross_references:
+    - "日本神話（記紀）"
+    - "西洋哲学（ソクラテス、カント、キェルケゴール等）"
+    - "現代起業家・思想家"
+    - "仏教・禅の思想"
+
+# Note投稿設定
+note:
+  post_time: "09:00"        # 毎日投稿する時刻
+  headless: false            # false=ブラウザ表示あり（確認用）、true=非表示
+  auto_publish: false        # true=自動公開、false=下書き保存のみ（推奨）
+  tags:
+    - "落語"
+    - "人生論"
+    - "じゅげむ"
+    - "Note"
+    - "自己啓発を疑う"
+
+# ヘッダー画像設定
+header:
+  width: 1280
+  height: 670
+  font: "Noto Serif CJK JP"
+
+# Wikipedia設定
+wikipedia:
+  lang: "ja"
+  list_page: "古典落語の演目一覧"
+  # 除外する演目（短すぎる・情報不足等）
+  exclude: []
